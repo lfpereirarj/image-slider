@@ -1,0 +1,310 @@
+/* http://meyerweb.com/eric/tools/css/reset/
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+body {
+    background-color: #1a1a1a;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    color: #cccccc;
+}
+
+#wrapper {
+    width: 700px;
+    margin: 0 auto;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+h1 {
+    font-size: 20px;
+    font-weight: normal;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    color: #888888;
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+#slider {
+    position: relative;
+    width: 700px;
+    height: 420px;
+    overflow: hidden;
+    -webkit-box-shadow: 0 4px 30px #000000;
+    -moz-box-shadow: 0 4px 30px #000000;
+    box-shadow: 0 4px 30px #000000;
+}
+
+.slide {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 700px;
+    height: 420px;
+}
+
+#slide-1 {
+    background-color: #0a3322;
+    background-image: -webkit-gradient(
+        linear, left top, left bottom,
+        from(#020e0a),
+        color-stop(35%, #082a1c),
+        color-stop(65%, #0e5c3a),
+        to(#041510)
+    );
+    background-image: -moz-linear-gradient(
+        top,
+        #020e0a 0%,
+        #082a1c 35%,
+        #0e5c3a 65%,
+        #041510 100%
+    );
+    background-image: linear-gradient(
+        to bottom,
+        #020e0a 0%,
+        #082a1c 35%,
+        #0e5c3a 65%,
+        #041510 100%
+    );
+}
+
+#slide-2 {
+    background-color: #041228;
+    background-image: -webkit-gradient(
+        linear, left top, left bottom,
+        from(#020408),
+        color-stop(30%, #041228),
+        color-stop(62%, #082050),
+        to(#041228)
+    );
+    background-image: -moz-linear-gradient(
+        top,
+        #020408 0%,
+        #041228 30%,
+        #082050 62%,
+        #041228 100%
+    );
+    background-image: linear-gradient(
+        to bottom,
+        #020408 0%,
+        #041228 30%,
+        #082050 62%,
+        #041228 100%
+    );
+}
+
+#slide-3 {
+    background-color: #b82000;
+    background-image: -webkit-gradient(
+        linear, left top, left bottom,
+        from(#0a0200),
+        color-stop(28%, #5c0800),
+        color-stop(58%, #b82000),
+        color-stop(82%, #e04000),
+        to(#f07000)
+    );
+    background-image: -moz-linear-gradient(
+        top,
+        #0a0200 0%,
+        #5c0800 28%,
+        #b82000 58%,
+        #e04000 82%,
+        #f07000 100%
+    );
+    background-image: linear-gradient(
+        to bottom,
+        #0a0200 0%,
+        #5c0800 28%,
+        #b82000 58%,
+        #e04000 82%,
+        #f07000 100%
+    );
+}
+
+#slide-4 {
+    background-color: #5c1480;
+    background-image: -webkit-gradient(
+        linear, left top, left bottom,
+        from(#08020e),
+        color-stop(28%, #2a0848),
+        color-stop(62%, #5c1480),
+        color-stop(85%, #8c1c6c),
+        to(#b82860)
+    );
+    background-image: -moz-linear-gradient(
+        top,
+        #08020e 0%,
+        #2a0848 28%,
+        #5c1480 62%,
+        #8c1c6c 85%,
+        #b82860 100%
+    );
+    background-image: linear-gradient(
+        to bottom,
+        #08020e 0%,
+        #2a0848 28%,
+        #5c1480 62%,
+        #8c1c6c 85%,
+        #b82860 100%
+    );
+}
+
+#slide-5 {
+    background-color: #8c5010;
+    background-image: -webkit-gradient(
+        linear, left top, left bottom,
+        from(#0a0600),
+        color-stop(25%, #3c1e00),
+        color-stop(55%, #8c5010),
+        color-stop(80%, #c08030),
+        to(#d4a050)
+    );
+    background-image: -moz-linear-gradient(
+        top,
+        #0a0600 0%,
+        #3c1e00 25%,
+        #8c5010 55%,
+        #c08030 80%,
+        #d4a050 100%
+    );
+    background-image: linear-gradient(
+        to bottom,
+        #0a0600 0%,
+        #3c1e00 25%,
+        #8c5010 55%,
+        #c08030 80%,
+        #d4a050 100%
+    );
+}
+
+.slide-inner {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 700px;
+    margin-top: -42px;
+    text-align: center;
+}
+
+.slide-inner h2 {
+    font-family: Georgia, "Times New Roman", Times, serif;
+    font-size: 34px;
+    font-weight: normal;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    color: #ffffff;
+    margin-bottom: 12px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
+}
+
+.slide-inner p {
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: rgba(255, 255, 255, 0.70);
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+}
+
+.btn-prev,
+.btn-next {
+    position: absolute;
+    top: 50%;
+    margin-top: -30px;
+    width: 38px;
+    height: 60px;
+    background-color: rgba(0, 0, 0, 0.40);
+    z-index: 20;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 42px;
+    line-height: 54px;
+    text-align: center;
+    display: block;
+}
+
+.btn-prev {
+    left: 0;
+}
+
+.btn-next {
+    right: 0;
+}
+
+.btn-prev:hover,
+.btn-next:hover {
+    background-color: rgba(0, 0, 0, 0.65);
+}
+
+#dots {
+    position: absolute;
+    bottom: 16px;
+    left: 0;
+    width: 700px;
+    text-align: center;
+    z-index: 20;
+}
+
+.dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    margin: 0 5px;
+    background-color: rgba(255, 255, 255, 0.35);
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.dot.active {
+    background-color: #ffffff;
+}
+
+.dot:hover {
+    background-color: rgba(255, 255, 255, 0.70);
+}
